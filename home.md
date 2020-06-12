@@ -2,8 +2,5 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Climbing route tracker and training planner** |    |                       
-|Jarkko Laine|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|Jarkko Laine|         |                                             
+|One final deadline, single meeting in August. |      |                   
