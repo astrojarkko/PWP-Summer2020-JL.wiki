@@ -54,7 +54,7 @@ Describe the Web API briefly and comment which is the main functionality that it
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] Clients using this service may implement applications similar to [...]“</em>
 
@@ -91,7 +91,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Climbing route tracker and training planner API provides simple functionalities to structure rock climbing history and training plans, which are stored individually for each user and consist of routes climbed in the past or to be climbed in future training sessions. Each climbing route includes location, type of climbing, and the difficulty grade. Past routes also include possibility for text description and image of the route. The information stored is only fully accessible and editable by the user that has submitted it, while the information of climbing routes climbed in specific location is freely accessible. The information stored in the database accessed by API uses grows gradually with increasing adaptation, and will eventually provide a database of climbing routes in various locations and basic statistics of the skill level of users in those areas.
+
 
 ## Main concepts and relations
 ---
@@ -103,13 +104,13 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 <bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
+A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
 Include a diagram which shows easily the relations among concepts.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
+This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
 
 
 </bloquote>
@@ -180,7 +181,11 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Clients applications using this service would be aimed for users who are interested in tracking their progression in climbing and plan future improvement with the training functionality. Such a client could be for example a simple smartphone application that provides an user interface for the API to easily add new routes that the user just climbed, and add/view/edit future training plans.
+
+With wide use of the API one potential client application would be to provide information of climbing locations e.g. through Google maps by using the climbing route locations users have entered. Such an application could be used to plan future trips to new climbing locations, or to view how to get there in the first place.
+
+Another potential client application would also be commercial climbing gyms who could use the open data stored (i.e. routes climbed in specific location) to follow the needs of their anonymized customer base and provide e.g. new routes with difficulty most suited for their customers.
 
 
 
@@ -223,15 +228,17 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The Crag API (https://www.thecrag.com/en/article/api) is the most advanced API that can be used to store and share rock climbing specific information. It is a RCP API and it's main functionalities include storing and access location (i.e. geographical area or climbing gym) specific information, or similarly storing and accessing information for individual users climbing history. One specific use case is for commercial rock climbing gyms to build their own client on top of the the API to, for example, track the climbing routes in their facilities, and provide real time information of the routes customers are climbing.
+
+Another example of a rock climbing specific API is the Mountain Project Data API (https://www.mountainproject.com/data). Compared to The Crag API its much more limited, and it is aimed for GET requests from the Mountain Project database. Such requests can for examples return information of specific geographical area or a climbing gym, or climbing routes completed by a registered user. This RCP API can not be used to store information in the database, and for example information of new climbing routes must be inserted some other way.
 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Setting up github project and wiki|Jarkko Laine|1h|
+|Studying deliverable 1 topics|Jarkko Laine|2h|
+|Writing the deliverable 1|Jarkko Laine|3h|
+||||
+||||
