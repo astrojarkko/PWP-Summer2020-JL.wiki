@@ -143,6 +143,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 :pencil2: The API permits users to add, remove, and edit climbed routes and training items. The climbed routes and training items are main concepts here, which both contain information for the date, location, climbing style or other activity in training (e.g. bouldering as a style or weight training), grade of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. Furthermore, the location can be textual (e.g. Oulun Kiipeilykeskus) to refer to an established and well known location, or GPS coordinates for less known location. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
 
 
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/1_description_main_relations.jpg)
 
 ## API uses
 ---
