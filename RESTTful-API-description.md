@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: Climbing route tracker and training planner API provides simple functionalities to structure rock climbing history and training plans, which are stored individually for each user and consist of routes climbed in the past or to be climbed in future training sessions. Each climbing route includes location, type of climbing, and the difficulty grade. Past routes also include possibility for text description and image of the route. The information stored is only fully accessible and editable by the user that has submitted it, while the information of climbing routes climbed in specific location is freely accessible. The information stored in the database accessed by API uses grows gradually with increasing adaptation, and will eventually provide a database of climbing routes in various locations and basic statistics of the skill level of users in those areas.
+:pencil2: Climbing route tracker and training planner API provides simple functionalities to structure rock climbing history and training plans, which are stored individually for each user and consist of routes climbed in the past or to be climbed in future training sessions. Each climbing route includes location, type of climbing, and the difficulty grade. Past routes also include possibility for text description and image of the route. Registration of the users is required, so that they can be authenticated and shown information related to their activities. The information stored is only fully accessible and editable by the user that has submitted it, while the information of routes climbed in specific location is freely accessible. The information stored in the database accessed by API uses grows gradually with increasing adaptation, and will eventually provide a database of climbing routes in various locations and basic statistics of the skill level of users in those areas.
 
 
 ## Main concepts and relations
@@ -140,7 +140,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: The API permits users to add, remove, and edit climbed routes and training items. The climbed routes and training items are main concepts here, which both contain information for the date, location, climbing style or other activity in training (e.g. bouldering as a style or weight training), grade of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. Furthermore, the location can be textual (e.g. Oulun Kiipeilykeskus) to refer to an established and well known location, or GPS coordinates for less known location. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
 
 
 
@@ -185,7 +185,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 With wide use of the API one potential client application would be to provide information of climbing locations e.g. through Google maps by using the climbing route locations users have entered. Such an application could be used to plan future trips to new climbing locations, or to view how to get there in the first place.
 
-Another potential client application would also be commercial climbing gyms who could use the open data stored (i.e. routes climbed in specific location) to follow the needs of their anonymized customer base and provide e.g. new routes with difficulty most suited for their customers.
+Another potential client application would also be commercial climbing gyms who could use the open data stored (i.e. routes climbed in specific location) to follow the needs of their anonymized customer base and provide e.g. new routes with difficulty most suited for their customers. In addition, climbing gyms could use the application to manage the current route inventory and plan for setting of new routes and for removal of old ones.
 
 
 
