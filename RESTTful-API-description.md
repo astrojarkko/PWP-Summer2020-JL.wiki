@@ -239,7 +239,7 @@ Another example of a rock climbing specific API is the Mountain Project Data API
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Setting up github project and wiki|Jarkko Laine|1h|
-|Studying deliverable 1 topics|Jarkko Laine|2h|
-|Writing the deliverable 1|Jarkko Laine|3h|
+|Studying deliverable 1 topics|Jarkko Laine|4h|
+|Writing the deliverable 1|Jarkko Laine|4h|
 ||||
 ||||
