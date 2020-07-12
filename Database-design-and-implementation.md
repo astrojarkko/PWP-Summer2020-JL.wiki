@@ -114,44 +114,44 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|email		|string	  |max 100 char.	 |Email of the user|not null					|					 |
+|email		|string	  |max 100 char.	 |Email of the user|unique, not null					|					 |
 |firstName|string 	|max 64 char.	   |First name of user|									|						|
 |lastName|string 	  |max 64 char.	   |Last name of user|									|						|
 
 
 
-### route
+### Route
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|userId		|int	  	|								 |							 |not null					  |user:id	 |
+|userId		|int	  	|								 |							 |not null					  |foreign key: user:id	 |
 |date     |date     |							   |Date when route was climbed|not null|						|
-|locationId|int 	  |								 |							 |not null						|location:id|
-|disciplineId|int   |							 	 |							 |not null						|discipline:id|
-|gradeId	|int 	  	|								 |							 |not null						|grade:id|
+|locationId|int 	  |								 |							 |not null						|foreign key: location:id|
+|disciplineId|int   |							 	 |							 |not null						|foreign key: discipline:id|
+|gradeId	|int 	  	|								 |							 |not null						|foreign key: grade:id|
 |extraInfo|string 	  |max 250 char. |Optional description of the route 	|	|			|
 
 
 
-### training
+### Training
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|userId		|int	  	|								 |							 |not null					  |user:id	 |
+|userId		|int	  	|								 |							 |not null					  |foreign key: user:id	 |
 |date     |date     |							   |Date for training event|not null		|						|
-|locationId|int 	  |								 |							 |not null						|location:id|
-|disciplineId|int   |							 	 |							 |not null						|discipline:id|
-|gradeId	|int 	  	|								 |							 |			   						|grade:id|
-|extraInfo|string 	  |max 250 char. |Optional description of the route|	|			|
+|locationId|int 	  |								 |							 |not null						|foreign key: location:id|
+|disciplineId|int   |							 	 |							 |not null						|foreign key: discipline:id|
+|gradeId	|int 	  	|								 |							 |			   						|foreign key: grade:id|
+|extraInfo|string 	  |max 250 char. |Optional description of the training|	|			|
 
-### location
+### Location
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|name		  |string 	|max 100 char.	 |							 |not null					  | 				 |
+|name		  |string 	|max 100 char.	 |Location name	 |not null, default = "Oulun Kiipeilykeskus"| 				 |
 |lat     	|float    |							   |GPS latitude for route|							| 				 |
 |lon			|float 	  |								 |GPS longitude for route|						|					 |
 
@@ -161,7 +161,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|name		  |string 	|								 |							 |not null, unique	  | 				 |
+|name		  |string 	|max 50 char.		 |Discipline name|not null, unique	  | 				 |
 
 
 ### grade
@@ -169,7 +169,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|name		  |string 	|								 |							 |not null, unique	  | 				 |
+|name		  |string 	|max 10 char. 	 |Difficulty grade|not null, unique	  | 				 |
 
 
 :pencil2: The above database table structure shown as a diagram.
@@ -308,7 +308,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
+|Database design|Jarkko Laine|3h|
 ||||
 ||||
 ||||
