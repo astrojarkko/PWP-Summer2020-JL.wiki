@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: Climbing route tracker and training planner API provides simple functionalities to structure rock climbing history and training plans, which are stored individually for each user and consist of routes climbed in the past or to be climbed in future training sessions. Each climbing route includes location, type of climbing, and the difficulty grade. Past routes also include possibility for text description and image of the route. Registration of the users is required, so that they can be authenticated and shown information related to their activities. The information stored is only fully accessible and editable by the user that has submitted it, while the information of routes climbed in specific location is freely accessible. The information stored in the database accessed by API uses grows gradually with increasing adaptation, and will eventually provide a database of climbing routes in various locations and basic statistics of the skill level of users in those areas.
+:pencil2: Climbing route tracker and training planner API provides simple functionalities to structure rock climbing history and training plans, which are stored individually for each user and consist of routes climbed in the past or to be climbed in future training sessions. Each climbing route includes location, type of climbing, the difficulty grade, and possibility for additional textual information. Registration of the users is required, so that they can be authenticated and shown information related to their activities. The information stored is only fully accessible and editable by the user that has submitted it, while the information of routes climbed in specific location is freely accessible. The information stored in the database accessed by API uses grows gradually with increasing adaptation, and will eventually provide a database of climbing routes in various locations and basic statistics of the skill level of users in those areas.
 
 
 ## Main concepts and relations
@@ -140,10 +140,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The API permits users to add, remove, and edit climbed routes and training items. The climbed routes and training items are main concepts here, which both contain information for the date, location, climbing style or other activity in training (e.g. bouldering as a style or weight training), grade of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. Furthermore, the location can be textual (e.g. Oulun Kiipeilykeskus) to refer to an established and well known location, or GPS coordinates for less known location. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
+:pencil2: The API permits users to add, remove, and edit climbed routes and training items. The user is the main concept here, under which there are concepts for climbed routes and training items. Both climbed routes and training items further contain information for the date, location, climbing or training discipline (e.g. bouldering or lead climbing), difficulty of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. The location, discipline, and difficulty are general concepts of climbing, and are shared by both climbed routes and training items. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
 
 
-![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/1_description_main_relations.jpg)
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/1_description_main_relations.png)
 
 ## API uses
 ---

@@ -96,7 +96,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <li>Details for attributes are provided (datatype, default value, characteristics etc.): <strong>0.5</strong></li>
 <li>Foreign keys follow the relationship diagram from deadline 1: <strong>0.75</strong>
 	<ul></li>
-		if necessary, you can update your diagram 
+		if necessary, you can update your diagram
 	</li></ul>
 </li>
 </ul>
@@ -106,16 +106,75 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: The database of the API has the following table structure.
+
+### User
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|email		|string	  |max 100 char.	 |Email of the user|not null					|					 |
+|firstName|string 	|max 64 char.	   |First name of user|									|						|
+|lastName|string 	  |max 64 char.	   |Last name of user|									|						|
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+
+
+### route
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|userId		|int	  	|								 |							 |not null					  |user:id	 |
+|date     |date     |							   |Date when route was climbed|not null|						|
+|locationId|int 	  |								 |							 |not null						|location:id|
+|disciplineId|int   |							 	 |							 |not null						|discipline:id|
+|gradeId	|int 	  	|								 |							 |not null						|grade:id|
+|extraInfo|string 	  |max 250 char. |Optional description of the route 	|	|			|
+
+
+
+### training
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|userId		|int	  	|								 |							 |not null					  |user:id	 |
+|date     |date     |							   |Date for training event|not null		|						|
+|locationId|int 	  |								 |							 |not null						|location:id|
+|disciplineId|int   |							 	 |							 |not null						|discipline:id|
+|gradeId	|int 	  	|								 |							 |			   						|grade:id|
+|extraInfo|string 	  |max 250 char. |Optional description of the route|	|			|
+
+### location
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|name		  |string 	|max 100 char.	 |							 |not null					  | 				 |
+|lat     	|float    |							   |GPS latitude for route|							| 				 |
+|lon			|float 	  |								 |GPS longitude for route|						|					 |
+
+
+### discipline
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|name		  |string 	|								 |							 |not null, unique	  | 				 |
+
+
+### grade
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id				|int			|								 |primary key		 |unique, not null		|					 |
+|name		  |string 	|								 |							 |not null, unique	  | 				 |
+
+
+:pencil2: The above database table structure shown as a diagram.
+
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/2_database_table_structure.png)
 
 ## Database implementation
 ---
@@ -130,7 +189,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <li>The ORM models and functions</li>
 <li>A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
 <li>The scripts used to generate your database (if any)</li>
-<li>If you are using python, the requirements.txt file.</li> 
+<li>If you are using python, the requirements.txt file.</li>
 
 <li>A README.md file containing:
 	<ul>
@@ -222,7 +281,7 @@ In this course, showing that your code works is primarily your responsibility. T
 In this section you can get a maximum of <strong>3.0</strong> points.
 <ul>
 <li>Methods in the test are correctly documented (functionality of each method): <strong>0.5</strong>(<i>0.25</i> if not all covered / <i>0</i> if just a few are covered)</li>
-<li>The test case cover all models in the database: <strong>1.0</strong> (<i>0.5</i> if not all methods covered (~90% coverage) / <i>0</i> if just a few methods covered). 
+<li>The test case cover all models in the database: <strong>1.0</strong> (<i>0.5</i> if not all methods covered (~90% coverage) / <i>0</i> if just a few methods covered).
 	<ul>
 		<li>In order to get full points, all CRUD methods should be tested for each model. For each model the script should, at least:
 			<ul>
@@ -246,11 +305,11 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 :pencil2: *You do not need to write anything here. Just complete the implementation*
 
 ---
-## Resources allocation 
+## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
