@@ -292,8 +292,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design|Jarkko Laine|3h|
-||||
+|Database design|Jarkko Laine|4h|
+|Database implementation|Jarkko Laine|7h|
 ||||
 ||||
 ||||
