@@ -119,32 +119,18 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |lastName|string 	  |max 64 char.	   |Last name of user|									|						|
 
 
-
 ### Route
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
 |userId		|int	  	|								 |							 |not null					  |foreign key: user:id	 |
-|date     |date     |							   |Date when route was climbed|not null|						|
+|date     |date     |							   |							 |not null|						|
 |locationId|int 	  |								 |							 |not null						|foreign key: location:id|
 |disciplineId|int   |							 	 |							 |not null						|foreign key: discipline:id|
 |gradeId	|int 	  	|								 |							 |not null						|foreign key: grade:id|
-|extraInfo|string 	  |max 250 char. |Optional description of the route 	|	|			|
+|extraInfo|string 	  |max 250 char. |Optional description					 	|	|			|
 
-
-
-### Training
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id				|int			|								 |primary key		 |unique, not null		|					 |
-|userId		|int	  	|								 |							 |not null					  |foreign key: user:id	 |
-|date     |date     |							   |Date for training event|not null		|						|
-|locationId|int 	  |								 |							 |not null						|foreign key: location:id|
-|disciplineId|int   |							 	 |							 |not null						|foreign key: discipline:id|
-|gradeId	|int 	  	|								 |							 |			   						|foreign key: grade:id|
-|extraInfo|string 	  |max 250 char. |Optional description of the training|	|			|
 
 ### Location
 
@@ -152,8 +138,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
 |name		  |string 	|max 100 char.	 |Location name	 |not null, default = "Oulun Kiipeilykeskus"| 				 |
-|lat     	|float    |							   |GPS latitude for route|							| 				 |
-|lon			|float 	  |								 |GPS longitude for route|						|					 |
 
 
 ### discipline
@@ -161,7 +145,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
-|name		  |string 	|max 50 char.		 |Discipline name|not null, unique	  | 				 |
+|name		  |string 	|max 50 char.		 |Discipline name|not null, unique, default = "Bouldering"	  | 				 |
 
 
 ### grade

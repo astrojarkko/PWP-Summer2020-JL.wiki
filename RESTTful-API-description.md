@@ -140,7 +140,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The API permits users to add, remove, and edit climbed routes and training items. The user is the main concept here, under which there are concepts for climbed routes and training items. Both climbed routes and training items further contain information for the date, location, climbing or training discipline (e.g. bouldering or lead climbing), difficulty of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. The location, discipline, and difficulty are general concepts of climbing, and are shared by both climbed routes and training items. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
+:pencil2: The API permits users to add, remove, and edit climbed routes and training items. The user is the main concept here, under which there are is concept for climbed routes and training items, which both further contain information for the date, location, climbing or training discipline (e.g. bouldering or lead climbing), difficulty of the climb (e.g. 6b+ in French scale system), and possible additional information for the climbed route or repetitions/duration in training. The location, discipline, and difficulty are separate general concepts of climbing, which are kept separate since many events/users share them. Specific date can have several climbs, training items, or both. User itself has email address, and first and last names saved by the API.
+
+**NOTE: the training functionality of the API has been taken out in all the following implementation in order to keep the workload and complexity of the project in order (i.e. the greyed portion of the diagram will not be implemented). The new topic of the project is thus: Climbing route tracker.
+
+The issues with adding a training plan functionality became obvious in the database design phase, but can still be implemented later on using the route tracker functionalities as template. In addition, training can still be indicated in the reduced functionality with the additional information of climbed routes.**
 
 
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/1_description_main_relations.png)
