@@ -244,6 +244,5 @@ Another example of a rock climbing specific API is the Mountain Project Data API
 |:------: |:----------:|:----------------:|
 |Setting up github project and wiki|Jarkko Laine|1h|
 |Studying deliverable 1 topics|Jarkko Laine|4h|
-|Writing the deliverable 1|Jarkko Laine|4h|
-||||
-||||
+|Writing the deliverable 1|Jarkko Laine|2h|
+|Iteration on API main concepts|Jarkko Laine|1h|

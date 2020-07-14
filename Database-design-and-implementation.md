@@ -126,9 +126,9 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |id				|int			|								 |primary key		 |unique, not null		|					 |
 |userId		|int	  	|								 |							 |not null					  |foreign key: user:id	 |
 |date     |date     |							   |							 |not null|						|
-|locationId|int 	  |								 |							 |not null						|foreign key: location:id|
-|disciplineId|int   |							 	 |							 |not null						|foreign key: discipline:id|
-|gradeId	|int 	  	|								 |							 |not null						|foreign key: grade:id|
+|locationId|int 	  |								 |							 |						|foreign key: location:id|
+|disciplineId|int   |							 	 |							 |						|foreign key: discipline:id|
+|gradeId	|int 	  	|								 |							 |						|foreign key: grade:id|
 |extraInfo|string 	  |max 250 char. |Optional description					 	|	|			|
 
 
@@ -292,8 +292,6 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design|Jarkko Laine|4h|
+|Database design|Jarkko Laine|6h|
 |Database implementation|Jarkko Laine|7h|
-||||
-||||
-||||
+|Database test design and implementation|Jarkko Laine|10h|
