@@ -172,16 +172,16 @@ ___
 
 |          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------  |:------:|:-----:|:-------:|:------:|:--------:|
-|user collection  |X			 |       |         |X       |          |
-|user			 				|X	     |X      |         |        |X         |
-|route collection |X       |       |         |X       |          |
-|user route     	|X       |X      |         |        |X         |  
-|location collection |X       |       |         |X       |          |
-|location  				|X       |       |         |        |          |  
-|discipline collection |X       |       |         |X       |          |
-|discipline				|X       |       |         |        |          |  
-|grade collection |X       |       |         |X       |          |
-|grade     				|X       |       |         |        |          |  
+|user collection  |Get list us users			 |       |         |Add a new user       |          |
+|user			 				|Get user information (ID)	     |Edit user information      |         |        |Delete specific user         |
+|route collection |Get all routes for user       |       |         |Add a new route for user       |          |
+|user route     	|Get users specific route     |Edit users specific route      |         |        |Delete users specific route         |  
+|location collection |Get all route locations for user       |       |         |Add a new location for user       |          |
+|location  				|Get routes in specific location for user       |       |         |        |          |  
+|discipline collection |Get all disciplines for user       |       |         |Add a new discipline for user       |          |
+|discipline				|Get routes in specific discipline for user       |       |         |        |          |  
+|grade collection |Get all grades for user       |       |         |Add a new grade for user       |          |
+|grade     				|Get routes in specific grade for user       |       |         |        |          |  
 
 
 
