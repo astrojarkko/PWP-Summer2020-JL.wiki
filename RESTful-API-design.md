@@ -120,7 +120,7 @@ You can get a maximum of 2.5 points after completing this section.
 |user collection			 |/api/users/																|collection of all users						|
 |user                  |/api/users/{user}/                        |specific user       						  	|
 |route collection      |/api/users/{user}/routes/                 |single user routes   							|
-|user route            |/api/users/{user}/routes/{route}          |single user specific route 				|
+|route            	   |/api/users/{user}/routes/{route}          |single user specific route 				|
 |location collection   |/api/users/{user}/routes/location/					      |locations for user  					      |
 |location					     |/api/users/{user}/routes/location/{location}     |single user routes in location		  |
 |discipline collection |/api/users/{user}/routes/discipline/						  |discipline for user    				  	|
@@ -173,14 +173,14 @@ ___
 |          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------  |:------:|:-----:|:-------:|:------:|:--------:|
 |user collection  |Get list of users			 |       |         |Add a new user       |          |
-|user			 				|Get user information (ID)	     |Edit user information      |         |        |Delete specific user         |
+|user			 				|Get information for user	     |Edit user information      |         |        |Delete specific user         |
 |route collection |Get all routes for user       |       |         |Add a new route for user       |          |
-|user route     	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
-|location collection |Get all route locations for user       |       |         |Add a new location for user       |          |
+|route     	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
+|location collection |Get all route locations for user       |       |         |       |          |
 |location  				|Get routes in specific location for user       |       |         |        |          |  
-|discipline collection |Get all disciplines for user       |       |         |Add a new discipline for user       |          |
+|discipline collection |Get all disciplines for user       |       |         |      |          |
 |discipline				|Get routes in specific discipline for user       |       |         |        |          |  
-|grade collection |Get all grades for user       |       |         |Add a new grade for user       |          |
+|grade collection |Get all grades for user       |       |         |       |          |
 |grade     				|Get routes in specific grade for user       |       |         |        |          |  
 
 
@@ -258,7 +258,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+:pencil2: API documentation can be found at apiary:  https://climbingroutetracker.docs.apiary.io
 
 
 
@@ -311,11 +311,16 @@ You can get a maximum of 8.0 points in this section:
 :pencil2: *Write here your text*
 
 
+Addressability: each resource has its own unique URI, which also convey they relationship between resources.
+
+Uniform interface: HTTP methods do behave in the standardized way.
+
+Connectedness: there is a path from all state to other states.
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
+|API resource, state diagram, and interface design|Jarkko Laine|10h|
+|API documentation|Jarkko Laine|XXXh|
+|REST conformance|Jarkko Laine|YYYh|
