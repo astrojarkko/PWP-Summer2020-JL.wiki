@@ -117,13 +117,22 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|user collection			 |/api/users/																|collection of all users						|
+|user                  |/api/users/{user}/                        |specific user       						  	|
+|route collection      |/api/users/{user}/routes/                 |single user routes   							|
+|user route            |/api/users/{user}/routes/{route}          |single user specific route 				|
+|location collection   |/api/users/{user}/routes/location/					      |locations for user  					      |
+|location					     |/api/users/{user}/routes/location/{location}     |single user routes in location		  |
+|discipline collection |/api/users/{user}/routes/discipline/						  |discipline for user    				  	|
+|discipline 			     |/api/users/{user}/routes/discipline/{discipline} |single user routes in discipline  	|
+|grade collection	     |/api/users/{user}/routes/grade/           				|grades for user            				|
+|grade   					     |/api/users/{user}/routes/grade/{grade}           |single user routes in grade				|
+
 
 
 :pencil2: *Draw here your state machine diagram*
 
-
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/3_state_diagram.png)
 
 ## Uniform interface
 
@@ -161,13 +170,20 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------:  |:------:|:-----:|:-------:|:------:|:--------:|
+|user collection  |X			 |       |         |X       |          |
+|user			 				|X	     |X      |         |        |X         |
+|route collection |X       |       |         |X       |          |
+|user route     	|X       |X      |         |        |X         |  
+|location collection |X       |       |         |X       |          |
+|location  				|X       |       |         |        |          |  
+|discipline collection |X       |       |         |X       |          |
+|discipline				|X       |       |         |        |          |  
+|grade collection |X       |       |         |X       |          |
+|grade     				|X       |       |         |        |          |  
+
+
 
 
 
@@ -181,7 +197,7 @@ ___
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 2 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> or <a href="https://cryptotrading.docs.apiary.io/#">Cryptotrading API</a>(created by previous year students) as a model. 
+You can take the <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> or <a href="https://cryptotrading.docs.apiary.io/#">Cryptotrading API</a>(created by previous year students) as a model.
 
 
 For all resources you must cover:
@@ -189,7 +205,7 @@ For all resources you must cover:
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
 <li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>If you are using an hypermedia type you must provide the profile utilized, including. 
+<li>If you are using an hypermedia type you must provide the profile utilized, including.
 <ul>
 <li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
 <li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
@@ -299,7 +315,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
