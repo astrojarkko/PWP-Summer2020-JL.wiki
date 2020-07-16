@@ -172,10 +172,10 @@ ___
 
 |          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------  |:------:|:-----:|:-------:|:------:|:--------:|
-|user collection  |Get list us users			 |       |         |Add a new user       |          |
+|user collection  |Get list of users			 |       |         |Add a new user       |          |
 |user			 				|Get user information (ID)	     |Edit user information      |         |        |Delete specific user         |
 |route collection |Get all routes for user       |       |         |Add a new route for user       |          |
-|user route     	|Get users specific route     |Edit users specific route      |         |        |Delete users specific route         |  
+|user route     	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
 |location collection |Get all route locations for user       |       |         |Add a new location for user       |          |
 |location  				|Get routes in specific location for user       |       |         |        |          |  
 |discipline collection |Get all disciplines for user       |       |         |Add a new discipline for user       |          |
