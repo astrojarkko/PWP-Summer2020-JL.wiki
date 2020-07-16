@@ -116,7 +116,7 @@ You can get a maximum of 2.5 points after completing this section.
 :pencil2: *This table might serve you as a guide*
 
 |  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
+|:------------------- |:------------|:--------------------|
 |user collection			 |/api/users/																|collection of all users						|
 |user                  |/api/users/{user}/                        |specific user       						  	|
 |route collection      |/api/users/{user}/routes/                 |single user routes   							|
@@ -171,7 +171,7 @@ ___
 :pencil2: *This table might serve you as a guide*
 
 |          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------:  |:------:|:-----:|:-------:|:------:|:--------:|
+|:------  |:------:|:-----:|:-------:|:------:|:--------:|
 |user collection  |X			 |       |         |X       |          |
 |user			 				|X	     |X      |         |        |X         |
 |route collection |X       |       |         |X       |          |
