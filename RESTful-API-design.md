@@ -310,7 +310,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 
 The route tracker API meets the REST principles due to the main reasons given below.
 
