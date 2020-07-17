@@ -260,6 +260,8 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: API documentation can be found at apiary:  https://climbingroutetracker.docs.apiary.io
 
+Documentation follows the example given in the course exercise material, and the Cryptotrading API given as a model in the task description.
+
 
 
 ## REST conformance
@@ -310,17 +312,24 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+The route tracker API meets the REST principles due to the main reasons given below.
 
-Addressability: each resource has its own unique URI, which also convey they relationship between resources.
+<strong>Addressability:</strong>
+Each resource has its own unique URI, which also convey they relationship between resources.
 
-Uniform interface: HTTP methods do behave in the standardized way.
+<strong>Uniform interface:</strong>
+The used HTTP methods by the API behave in the standardized way.
 
-Connectedness: there is a path from all state to other states.
+<strong>Connectedness:</strong>
+Paths exist from all resources/state to other resources/states.
+
+<strong>Statelessness:</strong>
+API does not store any state information.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |API resource, state diagram, and interface design|Jarkko Laine|10h|
-|API documentation|Jarkko Laine|XXXh|
-|REST conformance|Jarkko Laine|YYYh|
+|API documentation in apiary.io|Jarkko Laine|12h|
+|REST conformance|Jarkko Laine|1h|
