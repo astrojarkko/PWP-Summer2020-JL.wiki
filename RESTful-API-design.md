@@ -118,15 +118,15 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:------------------- |:------------|:--------------------|
 |user collection			 |/api/users/																|collection of all users						|
-|user                  |/api/users/{user}/                        |specific user       						  	|
+|user item             |/api/users/{user}/                        |specific user       						  	|
 |route collection      |/api/users/{user}/routes/                 |single user routes   							|
-|route            	   |/api/users/{user}/routes/{route}          |single user specific route 				|
-|location collection   |/api/users/{user}/routes/location/					      |locations for user  					      |
-|location					     |/api/users/{user}/routes/location/{location}     |single user routes in location		  |
-|discipline collection |/api/users/{user}/routes/discipline/						  |discipline for user    				  	|
-|discipline 			     |/api/users/{user}/routes/discipline/{discipline} |single user routes in discipline  	|
-|grade collection	     |/api/users/{user}/routes/grade/           				|grades for user            				|
-|grade   					     |/api/users/{user}/routes/grade/{grade}           |single user routes in grade				|
+|route item           	   |/api/users/{user}/routes/{route}          |single user specific route 				|
+|location collection   |/api/users/{user}/routes/locations/					      |locations for user  					      |
+|location	item				     |/api/users/{user}/routes/locations/{location}     |single user routes in location		  |
+|discipline collection |/api/users/{user}/routes/disciplines/						  |discipline for user    				  	|
+|discipline item			     |/api/users/{user}/routes/disciplines/{discipline} |single user routes in discipline  	|
+|grade collection	     |/api/users/{user}/routes/grades/           				|grades for user            				|
+|grade item  					     |/api/users/{user}/routes/grades/{grade}           |single user routes in grade				|
 
 
 
@@ -173,15 +173,15 @@ ___
 |          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------  |:------:|:-----:|:-------:|:------:|:--------:|
 |user collection  |Get list of users			 |       |         |Add a new user       |          |
-|user			 				|Get information for user	     |Edit user information      |         |        |Delete specific user         |
+|user	item		 				|Get information for user	     |Edit user information      |         |        |Delete specific user         |
 |route collection |Get all routes for user       |       |         |Add a new route for user       |          |
-|route     	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
+|route item    	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
 |location collection |Get all route locations for user       |       |         |       |          |
-|location  				|Get routes in specific location for user       |       |         |        |          |  
+|location item 				|Get routes in specific location for user       |       |         |        |          |  
 |discipline collection |Get all disciplines for user       |       |         |      |          |
-|discipline				|Get routes in specific discipline for user       |       |         |        |          |  
+|discipline	item			|Get routes in specific discipline for user       |       |         |        |          |  
 |grade collection |Get all grades for user       |       |         |       |          |
-|grade     				|Get routes in specific grade for user       |       |         |        |          |  
+|grade item    				|Get routes in specific grade for user       |       |         |        |          |  
 
 
 
@@ -310,7 +310,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: 
+:pencil2:
 
 The route tracker API meets the REST principles due to the main reasons given below.
 
