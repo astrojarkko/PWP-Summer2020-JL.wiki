@@ -113,24 +113,24 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2:
 
-|  Resource name       | Resource url | Resource description |
-|:------------------- |:------------|:--------------------|
-|user collection			 |/api/users/																|collection of all users						|
-|user item             |/api/users/{user}/                        |specific user       						  	|
-|route collection      |/api/users/{user}/routes/                 |single user routes   							|
-|route item           	   |/api/users/{user}/routes/{route}          |single user specific route 				|
-|location collection   |/api/users/{user}/routes/locations/					      |locations for user  					      |
-|location	item				     |/api/users/{user}/routes/locations/{location}     |single user routes in location		  |
-|discipline collection |/api/users/{user}/routes/disciplines/						  |discipline for user    				  	|
-|discipline item			     |/api/users/{user}/routes/disciplines/{discipline} |single user routes in discipline  	|
-|grade collection	     |/api/users/{user}/routes/grades/           				|grades for user            				|
-|grade item  					     |/api/users/{user}/routes/grades/{grade}           |single user routes in grade				|
+|  Resource name       		| Resource url 																			| Resource description |
+|:------------------- 		|:------------																			|:--------------------|
+|user collection			 		|/api/users/																				|collection of all users						|
+|user item             		|/api/users/{user}/                       					|specific user       						  	|
+|route collection      		|/api/users/{user}/routes/                 					|single user routes   							|
+|route item           	  |/api/users/{user}/routes/{route}          					|single user specific route 				|
+|location collection   		|/api/users/{user}/routes/locations/					      |locations for user  					      |
+|location	item				    |/api/users/{user}/routes/locations/{location}      |single user routes in location		  |
+|discipline collection 		|/api/users/{user}/routes/disciplines/						  |discipline for user    				  	|
+|discipline item			    |/api/users/{user}/routes/disciplines/{discipline}  |single user routes in discipline  	|
+|grade collection	     		|/api/users/{user}/routes/grades/           				|grades for user            				|
+|grade item  					    |/api/users/{user}/routes/grades/{grade}            |single user routes in grade				|
 
 
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2:
 
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/3_state_diagram.png)
 
@@ -168,20 +168,20 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+:pencil2:
 
-|          | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------  |:------:|:-----:|:-------:|:------:|:--------:|
-|user collection  |Get list of users			 |       |         |Add a new user       |          |
-|user	item		 				|Get information for user	     |Edit user information      |         |        |Delete specific user         |
-|route collection |Get all routes for user       |       |         |Add a new route for user       |          |
-|route item    	|Get specific route of user     |Edit specific route of user      |         |        |Delete specific route of user        |  
-|location collection |Get all route locations for user       |       |         |       |          |
-|location item 				|Get routes in specific location for user       |       |         |        |          |  
-|discipline collection |Get all disciplines for user       |       |         |      |          |
-|discipline	item			|Get routes in specific discipline for user       |       |         |        |          |  
-|grade collection |Get all grades for user       |       |         |       |          |
-|grade item    				|Get routes in specific grade for user       |       |         |        |          |  
+|          								|**GET**																			|**PUT**												|**PATCH**|**POST**									|**DELETE**											|
+|:------  								|:------:																			|:-----:												|:-------:|:------:									|:--------:											|
+|user collection  				|Get list of users			 											|      	 												|         |Add a new user       		|          											|
+|user	item		 						|Get information for user	     								|Edit user information      		|         |        									|Delete specific user         	|
+|route collection 				|Get all routes for user       								|       												|         |Add a new route for user |          											|
+|route item    						|Get specific route of user     							|Edit specific route of user   	|         |        									|Delete specific route of user	|  
+|location collection 			|Get all route locations for user       			|         										 	|         |       									|          											|
+|location item 						|Get routes in specific location for user     |       												|         |        									|          											|  
+|discipline collection 		|Get all disciplines for user       					|      			  									|         |     										|          											|
+|discipline	item					|Get routes in specific discipline for user   |      													|         |        									|          											|  
+|grade collection 				|Get all grades for user       								|       												|         |       									|          											|
+|grade item    						|Get routes in specific grade for user       	|       												|         |        									|          											|  
 
 
 

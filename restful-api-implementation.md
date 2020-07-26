@@ -74,9 +74,21 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
 
+|          							| **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------  							|:------:|:-----:|:-------:|:------:|:--------:|
+|user collection  			| X			 |       |         | X      |          |
+|user	item		 					| X      | X     |         |        | X        |
+|route collection 			| X      |       |         | X      |          |
+|route item    					| X      | X     |         |        | X        |  
+|location collection 		| X      |       |         |        |          |
+|location item 					| X      |       |         |        |          |  
+|discipline collection 	| X      |       |         |        |          |
+|discipline	item				| X      |       |         |        |          |  
+|grade collection 			| X      |       |         |        |          |
+|grade item    					| X      |       |         |        |          |  
 
 ## Resources implementation
 <details>
@@ -201,9 +213,5 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-
-
+|API implementation|Jarkko Laine|20h|
+|API testing|Jarkko Laine|16h|
