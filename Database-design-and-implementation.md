@@ -292,6 +292,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Learning about the subjects|Jarkko Laine|15h|
 |Database design|Jarkko Laine|6h|
 |Database implementation|Jarkko Laine|7h|
 |Database test design and implementation|Jarkko Laine|10h|

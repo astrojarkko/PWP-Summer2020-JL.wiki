@@ -330,6 +330,7 @@ API does not store any state information.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Learning about API design and documentation|Jarkko Laine|18h|
 |API resource, state diagram, and interface design|Jarkko Laine|10h|
 |API documentation in apiary.io|Jarkko Laine|12h|
 |REST conformance|Jarkko Laine|1h|

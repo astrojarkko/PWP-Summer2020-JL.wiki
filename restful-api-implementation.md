@@ -213,5 +213,6 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Learning about API implementation & testing|Jarkko Laine|20h|
 |API implementation|Jarkko Laine|20h|
 |API testing|Jarkko Laine|16h|
