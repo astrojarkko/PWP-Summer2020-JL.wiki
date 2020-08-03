@@ -194,12 +194,24 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+-Some of the exercise descriptions were rather cryptic even after going through the material several times. In the end to solve quite a few of the
+problems I had to find out what is actually asked by slamming code against Lovelace checks and figuring out the error messages.
+
+-Why are there two different example APIs joggled around in the exercises and material? I found that it makes consistently following the different sections rather difficult,
+and having a single full API that is being built throughout the exercises would make a big difference on how easy the material is to follow.
+
+-The client implementation: are especially the "GUI layout" and "Screen workflow" sections really necessary in a project course where not a single
+word was talked about such topics? Maybe rethink the client implementation section a bit more. I would emphasize on actually showing that the API functions as intended.
+
+
+
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||

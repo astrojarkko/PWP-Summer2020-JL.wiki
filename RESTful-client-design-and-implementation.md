@@ -77,6 +77,10 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+:pencil2: The client uses all the implemented resources of the API, and it provides functionality for users to
+add/edit/delete routes they have climbed, as well as edit/delete the user information. In addition, users can separately
+follow the routes they have climbed in different locations, disciplines, or grades.
+
 ### Functional requirements
 
 ---
@@ -114,7 +118,10 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Note that the "login" functionality in the diagram below is not currently fully implemented, and instead in this development version an user can be simply
+selected to further explore the client. The used resource is given in parenthesis for each use case.
+
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_uml.png)
 
 
 
@@ -153,7 +160,13 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: The GUI design and workflow diagram drawing shown below was the base for the client design.
+The actual implemented client has few additional features, namely the main routes list has links in each route
+row to display routes in the same location, discipline, or grade, and a few more links between screens.
+Despite these small additions the main design and flow remain unchanged.
+
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_gui_flow.png)
+
 
 ### Screen workflow
 
@@ -190,7 +203,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: The screen workflow is included in the above diagram.
 
 ## Client implementation
 
