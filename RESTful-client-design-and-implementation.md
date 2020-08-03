@@ -279,7 +279,21 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2:
+
+The screenshots below show the following (in order):
+-user information site with edit, delete, logout, and routes functionalities,
+-list of all routes user has,
+-subset of locations where user has routes,
+-all routes in one of the locations,
+-route information editing site.
+
+
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_1.png)
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_2.png)
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_3.png)
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_4.png)
+![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_5.png)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
