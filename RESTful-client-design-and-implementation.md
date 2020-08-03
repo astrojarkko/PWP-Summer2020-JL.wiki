@@ -282,11 +282,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2:
 
 The screenshots below show the following (in order):
--user information site with edit, delete, logout, and routes functionalities,
--list of all routes user has,
--subset of locations where user has routes,
--all routes in one of the locations,
--route information editing site.
+<ul>
+	<li> user information site with edit, delete, logout, and routes functionalities, </li>
+	<li> list of all routes user has, </li>
+	<li> subset of locations where user has routes, </li>
+	<li> all routes in one of the locations, </li>
+	<li> route information editing site. </li>
+</ul>
 
 
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_1.png)
