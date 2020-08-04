@@ -210,22 +210,12 @@ Make sincere comments about the course. How this course could be improved? What 
 :pencil2:
 
 <ul>
-	<li> Some of the exercise descriptions were rather cryptic for me, even after going through the material several times. This might be because I do not have any previous experience on web
-	programming, or much on APIs on general. In the end to solve quite a few of the problems I had to find out what is actually asked by slamming code against Lovelace checks,
-	and figuring out the error messages. This would probably be a non-issue in the normal schedule of the course with the exercise sessions. </li>
-
-	<li> After the above comment, I must say that Lovelace is great for programming exercises as proven also by other courses. :) </li>
-
-	<li> Why are there different example APIs joggled around in the exercises and material? I found that it makes following and connecting the different sections rather difficult,
-	and having a single full API that is being built consistently through the exercises would make a big difference on how easy the material is to follow. Now after the course I
-	am quite certain that having, for example, the musicmeta API as example and exercise source would provide complex and deep enough material. </li>
-
-	<li> The client implementation: are especially the "GUI layout" and "Screen workflow" sections really necessary in a project course where not a single
-	word was talked about such topics? Maybe rethink the client implementation section a bit more. I would emphasize on actually showing that the API functions as intended. </li>
-
-	<li> The full [sensorhub example API](https://github.com/enkwolf/pwp-course-sensorhub-api-example) was extremely useful when doing especially the later stages of the project, as it gives concrete examples on the folder structure, various setup files, and much more. </li>
-
-	<li> After completing the project alone, I would suggest more emphasis on making the project in a group even for students who are not in Oulu. The recent strange times have proven that there are tools for this, and working in a group would certainly make the amount of work more manageable. However, there should be better forum for  forming the groups, for which I have no concrete suggestions as it is always the most difficult part. </li>
+<li> Some of the exercise descriptions were rather cryptic for me, even after going through the material several times. This might be because I do not have any previous experience on web 	programming, or much on APIs on general. In the end to solve quite a few of the problems I had to find out what is actually asked by slamming code against Lovelace checks, and figuring out the error messages. This would probably be a non-issue in the normal schedule of the course with the exercise sessions. </li>
+<li> After the above comment, I must say that Lovelace is great for programming exercises as proven also by other courses. :) </li>
+<li> Why are there different example APIs joggled around in the exercises and material? I found that it makes following and connecting the different sections rather difficult, and having a single full API that is being built consistently through the exercises would make a big difference on how easy the material is to follow. Now after the course I am quite certain that having, for example, the musicmeta API as example and exercise source would provide complex and deep enough material. </li>
+<li> The client implementation: are especially the "GUI layout" and "Screen workflow" sections really necessary in a project course where not a single word was talked about such topics? Maybe rethink the client implementation section a bit more. I would emphasize on actually showing that the API functions as intended. </li>
+<li> The full [sensorhub example API](https://github.com/enkwolf/pwp-course-sensorhub-api-example) was extremely useful when doing especially the later stages of the project, as it gives concrete examples on the folder structure, various setup files, and much more. </li>
+<li> After completing the project alone, I would suggest more emphasis on making the project in a group even for students who are not in Oulu. The recent strange times have proven that there are tools for this, and working in a group would certainly make the amount of work more manageable. However, there should be better forum for  forming the groups, for which I have no concrete suggestions as it is always the most difficult part. </li>
 </ul>
 
 
