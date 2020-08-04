@@ -283,11 +283,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 The screenshots below show the following (in order):
 <ul>
-	<li> user information site with edit, delete, logout, and routes functionalities, </li>
-	<li> list of all routes user has, </li>
-	<li> subset of locations where user has routes, </li>
-	<li> all routes in one of the locations, </li>
-	<li> route information editing site. </li>
+<li> user information site with edit, delete, logout, and routes functionalities, </li>
+<li> list of all routes user has, </li>
+<li> subset of locations where user has routes, </li>
+<li> all routes in one of the locations, </li>
+<li> route information editing site. </li>
 </ul>
 
 
