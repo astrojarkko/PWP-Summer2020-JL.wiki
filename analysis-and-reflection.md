@@ -78,7 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2:
 
-There are several ways to further improve the functionality of the API and client:
+There are several ways to further improve the functionality of the API and client, for example:
 
 <ul>
 	<li> The API and database structure could probably be simplified, made more efficient, and more adaptable for future additions. As it is now it seems a bit messy. </li>
@@ -214,7 +214,7 @@ Make sincere comments about the course. How this course could be improved? What 
 <li> After the above comment, I must say that Lovelace is great for programming exercises as proven also by other courses. :) </li>
 <li> Why are there different example APIs joggled around in the exercises and material? I found that it makes following and connecting the different sections rather difficult, and having a single full API that is being built consistently through the exercises would make a big difference on how easy the material is to follow. Now after the course I am quite certain that having, for example, the musicmeta API as example and exercise source would provide complex and deep enough material. </li>
 <li> The client implementation: are especially the "GUI layout" and "Screen workflow" sections really necessary in a project course where not a single word was talked about such topics? Maybe rethink the client implementation section a bit more. I would emphasize on actually showing that the API functions as intended. </li>
-<li> The full [sensorhub example API](https://github.com/enkwolf/pwp-course-sensorhub-api-example) was extremely useful when doing especially the later stages of the project, as it gives concrete examples on the folder structure, various setup files, and much more. </li>
+<li> The full sensorhub example API git was extremely useful when doing especially the later stages of the project, as it gives concrete examples on the folder structure, various setup files, and much more. </li>
 <li> After completing the project alone, I would suggest more emphasis on making the project in a group even for students who are not in Oulu. The recent strange times have proven that there are tools for this, and working in a group would certainly make the amount of work more manageable. However, there should be better forum for  forming the groups, for which I have no concrete suggestions as it is always the most difficult part. </li>
 </ul>
 
