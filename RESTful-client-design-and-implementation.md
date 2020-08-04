@@ -291,6 +291,9 @@ The screenshots below show the following (in order):
 </ul>
 
 
+The client GUI used in the exercise 4. was used as a base for the client GUI here.
+
+
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_1.png)
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_2.png)
 ![](https://raw.githubusercontent.com/astrojarkko/PWP-Summer2020-JL/master/images/5_client_3.png)
