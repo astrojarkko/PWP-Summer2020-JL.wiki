@@ -112,7 +112,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id				|int			|								 |primary key		 |unique, not null		|					 |
 |email		|string	  |max 100 char.	 |Email of the user|unique, not null					|					 |
 |firstName|string 	|max 64 char.	   |First name of user|									|						|
